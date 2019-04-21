@@ -17,8 +17,8 @@ add options:
     {parse_transform, lager_transform}  
 ]}.
 ```
-Get deps:
-$ `rebar3 gfet-deps`  
+get deps:  
+$ `rebar3 get-deps`  
 
 ___appName.app.src___  
 add _lager_ to applications list:  
